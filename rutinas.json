@@ -1,0 +1,16 @@
+[
+  {
+    "id": 12,
+    "nombre": "",
+    "dificultad": "",
+    "creador": {
+      "nombre": "",
+      "especialidad": ""
+    },
+    "ejercicios": [
+      "Press Banca",
+      "Press inclinado",
+      "aperturas"
+    ]
+  }
+]
